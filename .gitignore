@@ -6,3 +6,6 @@ __pycache__/
 # Локальные настройки и файлы macOS
 .env
 .DS_Store
+
+# Datasets
+/data/
