@@ -1,13 +1,73 @@
-# Локальное окружение и кеш Python
-/.venv/
+# Python bytecode and caches
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
 
-# Локальные настройки и файлы macOS
+# Virtual environments
+/.venv/
+/venv/
+/env/
+/ENV/
+
+# Environment variables and local secrets
 .env
+.env.*
+!.env.example
+
+# Python packaging and build artifacts
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Test, coverage, type-checking, and lint caches
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.hypothesis/
+
+# Jupyter local files
+.ipynb_checkpoints/
+
+# Local IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS and Windows metadata
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
 
-# Datasets
+# Local datasets and generated experiment artifacts
 /data/
+/artifacts/
+/checkpoints/
+/models/
+/outputs/
 
+# Agent-generated local planning files
 /docs/agents/plan.md
